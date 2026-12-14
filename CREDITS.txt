@@ -1,0 +1,19 @@
+Private concept for CDCPDA. Verify usage rights before publishing. Rental images are illustrative.
+https://centraldistrictcpda.org/
+https://centraldistrictcpda.org/events/
+
+0.png  https://centraldistrictcpda.org/wp-content/uploads/2022/09/CDCPDA_Logo_Horizontal_WarmWhite_WEB-1.png
+11.jpeg  https://centraldistrictcpda.org/wp-content/uploads/revslider/video-media/Drone-CDCPDA-1_2.jpeg
+16.jpg  https://centraldistrictcpda.org/wp-content/uploads/2025/05/91702727_224930875586089_3244654763412815872_n.jpg
+2.jpg  https://centraldistrictcpda.org/wp-content/uploads/2023/09/Header-Banner-About.jpg
+3.webp  https://centraldistrictcpda.org/wp-content/uploads/2023/09/revMckinney.webp
+bold.ttf  https://fonts.gstatic.com/s/dmsans/v17/rP2tp2ywxg089UriI5-g4vlH9VoD8CmcqZG40F9JadbnoEwARZthTg.ttf
+italic.ttf  https://fonts.gstatic.com/s/dmserifdisplay/v17/-nFhOHM81r4j6k0gjAW3mujVU2B2G_Vx1w.ttf
+medium.ttf  https://fonts.gstatic.com/s/dmsans/v17/rP2tp2ywxg089UriI5-g4vlH9VoD8CmcqZG40F9JadbnoEwAfJthTg.ttf
+OFL-sans.txt  https://raw.githubusercontent.com/google/fonts/main/ofl/dmsans/OFL.txt
+OFL-serif.txt  https://raw.githubusercontent.com/google/fonts/main/ofl/dmserifdisplay/OFL.txt
+room1.jpg  https://images.unsplash.com/photo-1497366811353-6870744d04b2?w=1000&q=85
+room3.jpg  https://images.unsplash.com/photo-1511578314322-379afb476865?w=1000&q=85
+room5.jpg  https://images.unsplash.com/photo-1497366858526-0766cadbe8fa?w=1000&q=85
+sans.ttf  https://fonts.gstatic.com/s/dmsans/v17/rP2tp2ywxg089UriI5-g4vlH9VoD8CmcqZG40F9JadbnoEwAopxhTg.ttf
+serif.ttf  https://fonts.gstatic.com/s/dmserifdisplay/v17/-nFnOHM81r4j6k0gjAW3mujVU2B2K_c.ttf

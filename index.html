@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#123f36">
+<title>CDCPDA | Seattle’s Central District • Design preview</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="app.js"></script>
+</head>
+<body>
+<a href="#main" class="skip">Skip to content</a>
+<header><div class="wrap bar">
+<a href="#home" class="brand" aria-label="Central District Community Preservation & Development Authority (CDCPDA) home"><img src="assets/0.png" alt="CDCPDA"><span>Central District Community<br>Preservation &amp; Development Authority</span></a>
+<nav id="nav" aria-label="Main">
+<a href="#about">Our story</a><a href="#spaces">Rent a space</a><a href="#directory">Tenants</a><a href="#events">Events</a><a href="#contact">Contact</a>
+</nav>
+<button class="btn give" data-open="give">Donate <i data-i="up"></i></button>
+<button class="menu circle" aria-expanded="false" aria-controls="nav" aria-label="Menu"><i data-i="menu"></i></button>
+</div></header>
+<main id="main" tabindex="-1">
+<section id="home" class="page">
+<div class="hero">
+<div class="photo" role="region" aria-label="Center highlights" aria-roledescription="carousel">
+<img src="assets/11.jpeg" id="slide" alt="Aerial view of the McKinney Center among trees in Seattle">
+<div class="caption"><span aria-live="polite" id="caption">The McKinney Center</span><span id="count">01 / 03</span>
+<button class="circle" id="prev" aria-label="Previous photo"><i data-i="left"></i></button><button class="circle" id="next" aria-label="Next photo"><i data-i="arrow"></i></button></div>
+</div>
+<div class="wrap hero-copy">
+<h1>The McKinney<br>Center</h1>
+<a href="#contact" class="address"><svg width="19" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M20 10Q20 15 12 23Q4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>2120 S Jackson St, Seattle, WA</a>
+<div class="buttons"><a href="#spaces" class="btn">Rent a space <i data-i="arrow"></i></a><a class="textlink" href="#directory">Tenant directory</a></div>
+</div></div>
+<div class="wrap bulletin">
+<div><div class="head"><h2>Coming up</h2><a href="#events" class="textlink">All events <i data-i="arrow"></i></a></div><div id="home-events"></div>
+<button class="textlink archives" data-open="records">Board agendas &amp; minutes <i data-i="arrow"></i></button></div>
+<article class="history"><img src="assets/3.webp" alt="Rev. Dr. Samuel Berry McKinney"><div><h2>Who was <br>Dr. McKinney?</h2><p>In 1966, a Seattle pastor opened his church basement to neighbors looking for job training. That’s where our story begins.</p><a class="textlink" href="#about">Read our history <i data-i="arrow"></i></a></div></article>
+</div>
+</section>
+<section id="spaces" class="page wrap block" hidden>
+<div class="eyebrow">The McKinney Center</div><h1>Find your space.</h1>
+<p>Plan a workshop, a neighborhood meeting, or a celebration in the Central District.</p>
+<p class="note"><i data-i="info"></i> Demo only. Room names, photos, capacities and rental rates are illustrative. No live reservations.</p>
+<div class="filters">
+<label>Event type<select id="type"><option value="">All events</option><option>Meeting</option><option>Workshop</option><option>Celebration</option><option>Presentation</option></select></label>
+<label>Guests<input id="guests" type="number" min="1" max="999" placeholder="Any group size"></label>
+<label>Preferred date<input id="date" type="date"></label>
+<label>Duration<select id="hours"></select></label>
+<button class="textlink" id="clear">Reset filters <i data-i="reset"></i></button></div>
+<div class="head"><h2 id="result" aria-live="polite"></h2><button class="textlink" id="packet"><i data-i="file"></i> Print rental guide</button></div>
+<div class="grid" id="rooms"></div>
+</section>
+<section id="directory" class="page wrap block" hidden>
+<div class="eyebrow">Community</div><h1>Tenant directory.</h1>
+<p>Find a neighbor at the McKinney Center by organization or suite number.</p>
+<div class="search"><i data-i="search"></i><input aria-label="Search organizations and suites" id="search" placeholder="Search by name or suite" type="search"></div>
+<div id="tenants" class="grid" aria-live="polite"></div>
+</section>
+<section id="events" class="page wrap block" hidden>
+<div class="eyebrow">Meet your neighbors</div><h1>Community events.</h1>
+<p>All times are local to Seattle. Confirm details on the official calendar before attending.</p>
+<div class="buttons tabs"><button aria-pressed="true" data-filter="all">All events</button><button aria-pressed="false" data-filter="community">Community</button><button aria-pressed="false" data-filter="board">Board meetings</button></div>
+<div id="calendar"></div>
+<a class="textlink" href="https://centraldistrictcpda.org/events/" target="_blank" rel="noopener">Official event calendar <i data-i="up"></i></a>
+</section>
+<section id="about" class="page wrap block" hidden>
+<div class="eyebrow">Our story</div><h1>Built by the community.</h1>
+<div class="split"><img src="assets/3.webp" alt="Rev. Dr. Samuel Berry McKinney"><div><h2>From a church basement to a neighborhood landmark.</h2>
+<p>In 1966, Rev. Dr. Samuel Berry McKinney helped start the Seattle Opportunities Industrialization Center in his church basement. The program helped people who faced discrimination find training and work.</p>
+<p>In 2019, Washington’s legislature established CDCPDA. Today, the authority owns The McKinney Center for Community &amp; Economic Development, a six-story home for education, local enterprise and public gatherings.</p>
+<div class="buttons"><a class="btn" href="#directory">Meet our tenants <i data-i="arrow"></i></a><a class="textlink" href="https://centraldistrictcpda.org/mckinney-center-project/" target="_blank" rel="noopener">Full history <i data-i="up"></i></a></div></div></div>
+</section>
+<section id="contact" class="page wrap block" hidden>
+<div class="eyebrow">Seattle, Washington</div><h1>Visit the center.</h1>
+<div class="split"><img src="assets/2.jpg" alt="The McKinney Center and surrounding neighborhood"><div><h2>The McKinney Center for Community &amp; Economic Development</h2><p>2120 S Jackson St, Seattle, WA 98144<br>Parking entrance at 2100 S Main St</p>
+<a class="textlink" href="mailto:info@cdcpda.org">info@cdcpda.org <i data-i="up"></i></a>
+<div class="buttons"><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=2120+S+Jackson+St+Seattle+WA" target="_blank" rel="noopener">Directions <i data-i="up"></i></a><a class="textlink" href="https://centraldistrictcpda.org/contact/" target="_blank" rel="noopener">Request a tour <i data-i="up"></i></a></div></div></div>
+</section>
+</main>
+<footer><div class="wrap">
+<div class="footgrid"><div><a href="#home"><img src="assets/0.png" alt="CDCPDA home"></a><p>Central District Community Preservation<br>&amp; Development Authority (CDCPDA)</p></div>
+<div><b>Visit us</b><a href="#contact">2120 S Jackson St<br>Seattle, WA 98144</a><a href="mailto:info@cdcpda.org">info@cdcpda.org</a></div>
+<div><b>Stay connected</b><a href="https://centraldistrictcpda.org/sign-up/" target="_blank" rel="noopener">Newsletter signup ↗</a><button data-open="records">Public records</button><button data-open="give">Donate</button></div></div>
+<div class="credits">Independent design demo by Adarsh Pratap. No bookings or donations are processed here. <a href="https://centraldistrictcpda.org/" target="_blank" rel="noopener">Official CDCPDA site ↗</a></div>
+</div></footer>
+<dialog aria-labelledby="dialogTitle"><button class="close circle" aria-label="Close"><i data-i="close"></i></button><div id="content"></div></dialog>
+</body></html>
+
